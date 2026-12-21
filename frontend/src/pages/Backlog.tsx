@@ -481,10 +481,7 @@ const EMPTY_FORM: FeatureFormState = {
 };
 
 type NumKey =
-  | "user_business_value"
-  | "time_criticality"
-  | "risk_reduction_opportunity_enablement"
-  | "job_size";
+  "user_business_value" | "time_criticality" | "risk_reduction_opportunity_enablement" | "job_size";
 
 // ---------- Backlog page ----------
 
